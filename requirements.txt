@@ -1,6 +1,6 @@
 # Direct dependencies
 wheel
-Django==4.2.18; python_version != '3.7'
+Django==5.2.20; python_version != '3.7'
 Django==3.2.25; python_version == '3.7'
 django-stubs==1.11.0
 django-stubs-ext==0.4.0
