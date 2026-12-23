@@ -19,7 +19,7 @@ pytest-pep8==1.0.6
 asynctest==0.13.0
 coverage==6.3.2
 black==23.3.0; python_version == '3.7'
-black==24.10.0; python_version != '3.7'
+black==26.10.1; python_version != '3.7'
 flake8==5.0.4
 isort==5.10.1
 pre_commit==2.17.0
